@@ -1,8 +1,8 @@
 {
-  "version": "1.0.33",
-  "asset_url": "https://github.com/mattiamonza/azureReleaseTool-distribution/releases/download/v1.0.33/AzureReleaseTool.exe",
-  "sha256": "700b301c186f6de5e61e6a2a8745fda466b1fbf54d993f13cd76600f3a1832f7",
-  "released_at": "2026-11-05T10:44:17Z",
+  "version": "1.0.34",
+  "asset_url": "https://github.com/mattiamonza/azureReleaseTool-distribution/releases/download/v1.0.34/AzureReleaseTool.exe",
+  "sha256": "0d24137e292802666f9f728567bc1758178feb9308a3c56733889adbd97e0237",
+  "released_at": "2026-11-26T13:43:32Z",
   "min_launcher_version": "0.1.0",
-  "notes": "Reset e disconnessione VPN cancellano l'indicatore Copiata e il log di autenticazione Azure CLI; incluse le migliorie di affidabilità della versione 1.0.32."
+  "notes": "Note locali per pacchetto PUBLISH, associate a progetto e feed, con visualizzazione, aggiunta, eliminazione e importazione/esportazione JSON."
 }

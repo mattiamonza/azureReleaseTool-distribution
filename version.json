@@ -1,8 +1,8 @@
 {
-  "version": "1.0.34",
-  "asset_url": "https://github.com/mattiamonza/azureReleaseTool-distribution/releases/download/v1.0.34/AzureReleaseTool.exe",
-  "sha256": "0d24137e292802666f9f728567bc1758178feb9308a3c56733889adbd97e0237",
-  "released_at": "2026-11-26T13:43:32Z",
+  "version": "1.0.35",
+  "asset_url": "https://github.com/mattiamonza/azureReleaseTool-distribution/releases/download/v1.0.35/AzureReleaseTool.exe",
+  "sha256": "3b2a4eecb56fcf302899a198f69499ec70f53e115559ab5f334c24570fde6981",
+  "released_at": "2026-11-30T14:37:43Z",
   "min_launcher_version": "0.1.0",
-  "notes": "Note locali per pacchetto PUBLISH, associate a progetto e feed, con visualizzazione, aggiunta, eliminazione e importazione/esportazione JSON."
+  "notes": "Checklist dei branch PEGA nello Step 1, importazione dalla tabella della mail, modello tabellare configurabile e avviso non bloccante prima del Publish."
 }

@@ -1,8 +1,8 @@
 {
-  "version": "1.0.36",
-  "asset_url": "https://github.com/mattiamonza/azureReleaseTool-distribution/releases/download/v1.0.36/AzureReleaseTool.exe",
-  "sha256": "a473c34aa6f29f2ca367568e75224935f34627a444f068986f33537b610ab1f3",
-  "released_at": "2026-11-30T17:06:27Z",
+  "version": "1.0.37",
+  "asset_url": "https://github.com/mattiamonza/azureReleaseTool-distribution/releases/download/v1.0.37/AzureReleaseTool.exe",
+  "sha256": "bdfa974cb4a46c9bc025a13bd6c95924d48d1f00c3c0bd20e136e8700b6eab7c",
+  "released_at": "2026-12-01T20:32:43Z",
   "min_launcher_version": "0.1.0",
-  "notes": "I nomi dei branch nella checklist PEGA sono selezionabili e copiabili mantenendo le caselle di spunta."
+  "notes": "Importazione dalla tabella email di RIL, feed e Work Items, oltre ai branch PEGA, con selezione e conferma dei dati."
 }
